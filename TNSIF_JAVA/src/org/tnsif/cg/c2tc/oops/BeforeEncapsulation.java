@@ -1,7 +1,5 @@
 package org.tnsif.cg.c2tc.oops;
 
-
-	
 	class Employee{
 		String name;
 		int id;

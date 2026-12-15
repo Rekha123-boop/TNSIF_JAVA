@@ -30,7 +30,7 @@ package org.tnsif.cg.c2tc.oops;
 			emp.setName("rekha");
 			emp.setEmployeeid(123);
 			emp.setSalary(30000);
-			System.out.println("Employee Name:"+emp.getName());
+			System.out.println("Employee Name:"+emp.getName() + emp.getEmployeeid()  + emp.getSalary());
 			System.out.println("Employee id:"+emp.getEmployeeid());
 			System.out.println("salary:"+ emp.getSalary());
 			
