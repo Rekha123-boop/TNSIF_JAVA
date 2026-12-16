@@ -1,4 +1,6 @@
-package org.tnsif.cg.c2tc.statickeyworddemonstration;
+package org.thsif.cg.c2tc.FinalKeywordDemonstration;
+
+
 final class AdharCard{
 	long adharNumber=12345678;
 	String name="ravi kumar";
@@ -10,7 +12,7 @@ final class AdharCard{
 		// if we extend Adharcard class with another class when final is declared it show error
 	}
 	}
-public class FinalOneClass {
+public class FinalOnClass {
 	public static void main(String[] args) {
 		AdharCard adhar=new AdharCard();
 		adhar.display();
